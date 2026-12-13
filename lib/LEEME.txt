@@ -1,0 +1,5 @@
+Coloque aquí el conector JDBC de MySQL (mysql-connector-j-X.Y.Z.jar), que se descarga de
+https://dev.mysql.com/downloads/connector/j/ (opción "Platform Independent").
+
+En Apache NetBeans: clic derecho en "Libraries" del proyecto > Add JAR/Folder > elegir el .jar de esta carpeta.
+Sin el conector, la aplicación muestra un aviso y funciona en memoria (los datos no se conservan al salir).
